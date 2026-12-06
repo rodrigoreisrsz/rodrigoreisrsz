@@ -71,6 +71,8 @@ Sistema completo para Lavoura/Agroindústria com monitoramento em tempo real e a
 
   **Tech Stack:**Kotlin, Ktor, PostgresSQL, TypeScript**
 
+---
+
 ** 🍹[Parada Obrigatória](https://paradaobrigatoriadps.vercel.app/) - Plataforma E-commerce
 
 Sistema de gerenciamento de catálogo de bebidas com automação para pedidos.
@@ -79,8 +81,18 @@ Sistema de gerenciamento de catálogo de bebidas com automação para pedidos.
 - ✅ Painel administrativo
 - ✅ Full Stack com JavaScript e React
 
- **Tech Stack:**JavaScript, React , PostgresSQL**
+ **Tech Stack:**JavaScript, React , PostgreSQL**
 
+ ** 📊[Sennior](https://www.sennior.com.br/) - Sistema de gerenciamento
+
+ Sistema de gerenciamento de serviços financeiros.
+
+- ✅ Criação do painel administrativo
+- ✅ Gráficos para acompanhamento real
+- ✅ Registro de clientes e análise financeira
+- ✅ Full Stack com JavaScript
+ 
+**Tech Stack:**Java/Spring, JavaScript, PostgreSQL**
 
 ## 📫 Contato
 
