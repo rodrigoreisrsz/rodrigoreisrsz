@@ -1,10 +1,16 @@
-**Analista e Desenvolvedor de Software**, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor full stack com foco em **backend Java**.
+##Sobre mim
+
+- 💻 Desenvolvedor Full Stack focado em **Java/Spring** e **TypeScript**
+- 💼 Trabalhando como **Voluntário** na **ChargedCode**
+- 🖋️ Aprofundando conhecimentos em **arquitetura de sistemas**, **APIs escaláveis** e **desenvolvimento full-stack**
+- 📍 Salvador, Bahia, Brazil
+
 
 Atualmente, trabalho como voluntariado no desenvolvimento da ChargedCode um projeto em equipe com foco em tutoria para novos desenvolvedores, participando desde a análise de requisitos, modelagem do banco de dados até a implementação de APIs, regras de negócio, testes automatizados e integração com o frontend.
 
-Tenho interesse em **backend, arquitetura de software, qualidade de código, testes automatizados, APIs REST e desenvolvimento de aplicações escaláveis e de fácil manutenção**.
+---
 
-## 💻 Tecnologias e ferramentas
+## Skills
 
 ### Backend
 
@@ -19,7 +25,7 @@ Tenho interesse em **backend, arquitetura de software, qualidade de código, tes
   <img src="https://skillicons.dev/icons?i=angular,typescript&theme=dark" alt="Angular, TypeScript"/>
 </p>
 
-### Bancos de dados
+### Database
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL,MongoDB"/>
@@ -41,6 +47,41 @@ Tenho interesse em **backend, arquitetura de software, qualidade de código, tes
   <img height="48" src="https://cdn.simpleicons.org/redhatopenshift/EE0000" alt="OpenShift"/>
 </p>
 
+---
+
+##Experiência de trabalho
+
+**Voluntário Full Stack**
+[**ChargedCode**]() ) • Full-time • Mar 2026 – Presente \
+Linguagens & Tecnologias: `Java`, `Spring`, `React Native`, `PostgresSQL`, `Docker`, `TypeScript` \
+
+<br/>
+
+---
+
+## Projetos em destaque 
+
+## 🌱 [Agrivance](https://site-agrivance-tumd.vercel.app/) - Aplicação Web e Mobile
+
+Sistema completo para Lavoura/Agroindústria com monitoramento em tempo real e ações rápidas.
+
+- ✅ Fácil manejo, garantindo análises diretas.
+- ✅ API de monitoramento do clima em tempo real
+- ✅ Backend em Kotlin/ktor com REST APIs
+
+  **Tech Stack:**Kotlin, Ktor, PostgresSQL, TypeScript**
+
+** 🍹[Parada Obrigatória](https://paradaobrigatoriadps.vercel.app/) - Plataforma E-commerce
+
+Sistema de gerenciamento de catálogo de bebidas com automação para pedidos.
+
+- ✅ Automação de pedidos com API do WhatsApp
+- ✅ Painel administrativo
+- ✅ Full Stack com JavaScript e React
+
+ **Tech Stack:**JavaScript, React , PostgresSQL**
+
+
 ## 📫 Contato
 
 <p>
@@ -52,3 +93,5 @@ Tenho interesse em **backend, arquitetura de software, qualidade de código, tes
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
   </a>
 </p>
+
+**"Criando soluções escaláveis que agreguem valor a todo e qualquer usuário".**
