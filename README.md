@@ -1,4 +1,4 @@
-##Sobre mim
+**Sobre mim**
 
 - 💻 Desenvolvedor Full Stack focado em **Java/Spring** e **TypeScript**
 - 💼 Trabalhando como **Voluntário** na **ChargedCode**
@@ -49,10 +49,10 @@ Atualmente, trabalho como voluntariado no desenvolvimento da ChargedCode um proj
 
 ---
 
-##Experiência de trabalho
+**Experiência de trabalho**
 
 **Voluntário Full Stack**
-[**ChargedCode**]() ) • Full-time • Mar 2026 – Presente \
+[**ChargedCode**]() • Full-time • Mar 2026 – Presente \
 Linguagens & Tecnologias: `Java`, `Spring`, `React Native`, `PostgresSQL`, `Docker`, `TypeScript` \
 
 <br/>
