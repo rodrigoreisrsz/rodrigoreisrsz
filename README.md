@@ -69,11 +69,11 @@ Sistema completo para Lavoura/Agroindústria com monitoramento em tempo real e a
 - ✅ API de monitoramento do clima em tempo real
 - ✅ Backend em Kotlin/ktor com REST APIs
 
-  **Tech Stack:**Kotlin, Ktor, PostgresSQL, TypeScript**
+  **Tech Stack:**Kotlin, Ktor, PostgresSQL, TypeScript****
 
 ---
 
-** 🍹[Parada Obrigatória](https://paradaobrigatoriadps.vercel.app/) - Plataforma E-commerce
+## 🍹[Parada Obrigatória](https://paradaobrigatoriadps.vercel.app/) - Plataforma E-commerce
 
 Sistema de gerenciamento de catálogo de bebidas com automação para pedidos.
 
@@ -81,9 +81,11 @@ Sistema de gerenciamento de catálogo de bebidas com automação para pedidos.
 - ✅ Painel administrativo
 - ✅ Full Stack com JavaScript e React
 
- **Tech Stack:**JavaScript, React , PostgreSQL**
+ **Tech Stack:**JavaScript, React , PostgreSQL****
 
- ** 📊[Sennior](https://www.sennior.com.br/) - Sistema de gerenciamento
+ ---
+
+ ## 📊[Sennior](https://www.sennior.com.br/) - Sistema de gerenciamento
 
  Sistema de gerenciamento de serviços financeiros.
 
@@ -92,7 +94,9 @@ Sistema de gerenciamento de catálogo de bebidas com automação para pedidos.
 - ✅ Registro de clientes e análise financeira
 - ✅ Full Stack com JavaScript
  
-**Tech Stack:**Java/Spring, JavaScript, PostgreSQL**
+**Tech Stack:**Java/Spring, JavaScript, PostgreSQL****
+
+---
 
 ## 📫 Contato
 
