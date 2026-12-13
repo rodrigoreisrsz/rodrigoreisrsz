@@ -61,6 +61,17 @@ Linguagens & Tecnologias: `Java`, `Spring`, `React Native`, `PostgresSQL`, `Dock
 
 ## Projetos em destaque 
 
+
+## ⚽ [FUTSTORE]() - E-commerce de Acessórios Esportivos
+
+Sistema e-commerce completo junto com painel admin.
+
+- ✅ Foco na usabilidade e experiência do cliente
+- ✅ Api com redirecionamento para WhatsApp
+- ✅ Backend em Node.Js com REST API
+
+  **Tech Stack:**Node.Js, Rxpress, PostgreSQL, TypeScript, React****
+
 ## 🌱 [Agrivance](https://site-agrivance-tumd.vercel.app/) - Aplicação Web e Mobile
 
 Sistema completo para Lavoura/Agroindústria com monitoramento em tempo real e ações rápidas.
