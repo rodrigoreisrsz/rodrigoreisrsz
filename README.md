@@ -71,7 +71,7 @@ Sistema e-commerce junto com painel admin.
 - ✅ Api com redirecionamento para WhatsApp
 - ✅ Backend em Node.Js com REST API
 
-  **Tech Stack:**Node.Js, Rxpress, PostgreSQL, TypeScript, React****
+  **Tech Stack:**Node.Js, Express, PostgreSQL, TypeScript, React****
 
 ## 🌱 [Agrivance](https://site-agrivance-tumd.vercel.app/) - Aplicação Web e Mobile
 
