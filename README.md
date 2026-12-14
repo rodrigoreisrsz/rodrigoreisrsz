@@ -64,9 +64,10 @@ Linguagens & Tecnologias: `Java`, `Spring`, `React Native`, `PostgresSQL`, `Dock
 
 ## ⚽ [FUTSTORE]() - E-commerce de Acessórios Esportivos
 
-Sistema e-commerce completo junto com painel admin.
+Sistema e-commerce junto com painel admin.
 
 - ✅ Foco na usabilidade e experiência do cliente
+- ✅ Mais de 60+ produtos cadastrados.
 - ✅ Api com redirecionamento para WhatsApp
 - ✅ Backend em Node.Js com REST API
 
