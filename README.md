@@ -1,6 +1,6 @@
 **Sobre mim**
 
-- 💻 Desenvolvedor Full Stack focado em **Java/Spring** e **TypeScript**
+- 💻 Desenvolvedor Full Stack focado em **Java/Spring** e **TypeScript/Node.js**
 - 💼 Trabalhando como **Voluntário** na **ChargedCode**
 - 🖋️ Aprofundando conhecimentos em **arquitetura de sistemas**, **APIs escaláveis** e **desenvolvimento full-stack**
 - 📍 Salvador, Bahia, Brazil
